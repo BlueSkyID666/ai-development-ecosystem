@@ -28,4 +28,11 @@
 - **Potential relevance:** A design reference for event-driven agent workflows.
 - **Status:** Catalogue entry only; Claude Code-specific examples should not be assumed to work in Codex.
 
+## Orkas
+
+- **Upstream:** [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas)
+- **Category:** Project-level agent orchestration
+- **Potential relevance:** Review an open-source local-first desktop workspace where a Commander coordinates project tasks across built-in specialists and supported external coding agents.
+- **Status:** Catalogue entry only. Consult the upstream setup for agent availability, operating systems, and model configuration.
+
 **Compatibility caution:** Agent orchestration tools often target a particular runtime. Similar terminology does not guarantee interoperability. Verify supported agents, versions, operating systems, and permissions upstream.
